@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer - Home</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .hero-section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: var(--spacing-lg);
+        }
+        
+        .hero-content {
+            max-width: 800px;
+        }
+        
+        .hero-title {
+            font-size: 4rem;
+            font-weight: 700;
+            margin-bottom: var(--spacing-md);
+            line-height: 1.2;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.5rem;
+            color: var(--text-secondary);
+            margin-bottom: var(--spacing-xl);
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: var(--spacing-md);
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-xl);
+        }
+        
+        .feature-card {
+            text-align: center;
+            padding: var(--spacing-lg);
+        }
+        
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: var(--spacing-md);
+        }
+        
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title text-gradient fade-in">
+                AI Resume Analyzer
+            </h1>
+            <p class="hero-subtitle fade-in stagger-1">
+                Get instant AI-powered feedback on your resume with ATS scoring, skill analysis, and personalized improvement suggestions
+            </p>
+            
+            <div class="cta-buttons fade-in stagger-2">
+                <a href="views/register.php" class="btn btn-primary" style="font-size: 1.1rem; padding: 16px 40px;">
+                    Get Started Free
+                </a>
+                <a href="views/login.php" class="btn btn-outline" style="font-size: 1.1rem; padding: 16px 40px;">
+                    Login
+                </a>
+            </div>
+            
+            <div class="feature-grid">
+                <div class="glass-card feature-card hover-lift fade-in stagger-3">
+                    <div class="feature-icon">🎯</div>
+                    <h3>ATS Score</h3>
+                    <p class="text-secondary">Get a score from 0-100 on how well your resume passes ATS systems</p>
+                </div>
+                
+                <div class="glass-card feature-card hover-lift fade-in stagger-4">
+                    <div class="feature-icon">🔍</div>
+                    <h3>Skill Analysis</h3>
+                    <p class="text-secondary">AI extracts your skills and identifies what's missing for your target role</p>
+                </div>
+                
+                <div class="glass-card feature-card hover-lift fade-in stagger-5">
+                    <div class="feature-icon">💡</div>
+                    <h3>Smart Suggestions</h3>
+                    <p class="text-secondary">Receive actionable recommendations to improve your resume</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

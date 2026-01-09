@@ -1,0 +1,16 @@
+{
+    "name": "ai-resume-analyzer/app",
+    "description": "AI-powered resume analysis platform with ATS scoring",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "smalot/pdfparser": "^2.0",
+        "phpoffice/phpword": "^1.0",
+        "tecnickcom/tcpdf": "^6.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
